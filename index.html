@@ -88,6 +88,8 @@
       content: "Captura del proyecto"; position: absolute; inset: 0;
       display: grid; place-items: center; color: var(--acento); font-weight: 600; font-size: 0.9rem;
     }
+    .proyecto-video { background: #000; display: flex; align-items: center; }
+    .proyecto-video video { width: 100%; max-height: 100%; aspect-ratio: 16 / 9; object-fit: contain; display: block; background: #000; }
     .proyecto-cuerpo { padding: 28px 30px; display: flex; flex-direction: column; gap: 14px; }
     .proyecto-contexto { display: flex; flex-wrap: wrap; gap: 8px; }
     .insignia {
@@ -278,9 +280,13 @@
 
           <!-- Proyecto 3: Andén Cero -->
           <article class="proyecto">
-            <div class="proyecto-imagen">
-              <img src="img/anden-cero.png" alt="Partida de Andén Cero en la estación de tren" loading="lazy"
-                   onerror="this.parentElement.classList.add('sin-imagen'); this.remove();">
+            <div class="proyecto-imagen proyecto-video">
+              <!-- El tráiler se sirve desde la web del juego: preload="none" para que no se descargue hasta tocar Play -->
+              <video controls preload="none" playsinline
+                     poster="https://matiasfauda23.github.io/anden-cero-web/img/sala.jpg"
+                     aria-label="Tráiler de Andén Cero">
+                <source src="https://matiasfauda23.github.io/anden-cero-web/video/trailer.mp4" type="video/mp4">
+              </video>
             </div>
             <div class="proyecto-cuerpo">
               <div class="proyecto-contexto">
@@ -309,7 +315,7 @@
                 <span class="tecnologia">Jira</span>
               </div>
               <div class="enlaces">
-                <a class="enlace principal" href="https://matiasfauda23.github.io/anden-cero-web" target="_blank" rel="noopener noreferrer">Sitio del juego</a>
+                <a class="enlace principal" href="https://matiasfauda23.github.io/anden-cero-web/" target="_blank" rel="noopener noreferrer">Sitio y descarga del juego</a>
               </div>
             </div>
           </article>
