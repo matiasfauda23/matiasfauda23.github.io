@@ -1,32 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="PispIAr: asistente de IA que responde con fuentes citadas">
-  <rect width="800" height="500" fill="#0f2a44"/>
-  <g opacity="0.95">
-    <rect x="470" y="70" width="230" height="290" rx="16" fill="#ffffff" opacity="0.12"/>
-    <rect x="440" y="100" width="230" height="290" rx="16" fill="#ffffff"/>
-    <rect x="466" y="130" width="120" height="12" rx="6" fill="#1f5f9e"/>
-    <rect x="466" y="162" width="178" height="8" rx="4" fill="#dfe3e8"/>
-    <rect x="466" y="180" width="160" height="8" rx="4" fill="#dfe3e8"/>
-    <rect x="466" y="198" width="170" height="8" rx="4" fill="#dfe3e8"/>
-    <rect x="466" y="230" width="100" height="10" rx="5" fill="#14213d" opacity="0.7"/>
-    <rect x="466" y="256" width="178" height="8" rx="4" fill="#dfe3e8"/>
-    <rect x="466" y="274" width="140" height="8" rx="4" fill="#dfe3e8"/>
-    <rect x="466" y="292" width="165" height="8" rx="4" fill="#dfe3e8"/>
-    <rect x="466" y="340" width="72" height="22" rx="11" fill="#e8f0f8"/>
-    <text x="502" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1f5f9e">Vigente</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Portada de PispIAr, manual de operaciones con asistente de IA: el asistente El hornero responde una pregunta y cita un documento vigente como fuente.">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#1F5848" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#0B4233" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card">
+      <rect x="430" y="70" width="324" height="352" rx="22"/>
+    </clipPath>
+  </defs>
+  <rect width="800" height="500" fill="#0B4233"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <g>
+    <rect x="48" y="140" width="52" height="52" rx="14" fill="#FCFDFC"/>
+    <circle cx="72" cy="166" r="17" fill="#E85114"/>
+    <polygon points="87,162 97,166 87,170" fill="#E85114"/>
+    <circle cx="76" cy="162" r="6" fill="#FCFDFC"/>
+    <circle cx="77" cy="162" r="3" fill="#1E2B27"/>
   </g>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <rect x="330" y="300" width="300" height="120" rx="18" fill="#e8f0f8"/>
-    <path d="M360 420 l0 26 l26 -26 z" fill="#e8f0f8"/>
-    <text x="352" y="338" font-size="15" font-weight="700" fill="#0f2a44">Asistente</text>
-    <text x="352" y="364" font-size="15" fill="#14213d">El reintegro se pide dentro de</text>
-    <text x="352" y="386" font-size="15" fill="#14213d">los 30 días hábiles.</text>
-    <rect x="512" y="372" width="40" height="22" rx="6" fill="#1f5f9e"/>
-    <text x="532" y="388" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">S1</text>
-    <rect x="558" y="372" width="40" height="22" rx="6" fill="#1f5f9e"/>
-    <text x="578" y="388" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">S2</text>
+  <text x="46" y="268" font-family="'Plus Jakarta Sans', Inter, Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2" fill="#F2F5F3">Pisp<tspan fill="#E85114">IA</tspan>r</text>
+  <rect x="48" y="292" width="64" height="6" rx="3" fill="#E85114"/>
+  <text font-family="'Plus Jakarta Sans', Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="500" fill="#B9CEC6">
+    <tspan x="48" y="338">Manual de operaciones</tspan>
+    <tspan x="48" y="368">con asistente de IA</tspan>
+  </text>
+  <rect x="438" y="80" width="324" height="352" rx="22" fill="#04261D" opacity="0.45"/>
+  <g clip-path="url(#card)">
+    <rect x="430" y="70" width="324" height="352" fill="#FCFDFC"/>
+    <rect x="430" y="70" width="324" height="62" fill="#123F33"/>
+    <rect x="450" y="85" width="32" height="32" rx="9" fill="#FCFDFC"/>
+    <circle cx="465" cy="101" r="10" fill="#E85114"/>
+    <polygon points="474,98.5 480,101 474,103.5" fill="#E85114"/>
+    <circle cx="467.5" cy="98.5" r="3.5" fill="#FCFDFC"/>
+    <circle cx="468" cy="98.5" r="1.8" fill="#1E2B27"/>
+    <text x="494" y="107" font-family="'Plus Jakarta Sans', Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#F2F5F3">El hornero</text>
+    <rect x="572" y="150" width="162" height="34" rx="17" fill="#5B3A24"/>
+    <rect x="590" y="163.5" width="122" height="7" rx="3.5" fill="#F3E7DD"/>
+    <circle cx="455" cy="207" r="9" fill="#E85114"/>
+    <circle cx="457" cy="205" r="3" fill="#FCFDFC"/>
+    <rect x="470" y="196" width="264" height="182" rx="16" fill="#EEF3F0"/>
+    <rect x="486" y="214" width="206" height="7" rx="3.5" fill="#8E9C96"/>
+    <rect x="486" y="230" width="226" height="7" rx="3.5" fill="#8E9C96"/>
+    <rect x="486" y="246" width="152" height="7" rx="3.5" fill="#8E9C96"/>
+    <circle cx="652" cy="249.5" r="7.5" fill="#0B4233"/>
+    <text x="652" y="253" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#FCFDFC">1</text>
+    <rect x="486" y="262" width="184" height="7" rx="3.5" fill="#8E9C96"/>
+    <rect x="486" y="286" width="232" height="76" rx="12" fill="#FDF4DC" stroke="#E6C463" stroke-width="1.5"/>
+    <rect x="498" y="300" width="30" height="36" rx="7" fill="#F2C443"/>
+    <rect x="505" y="310" width="16" height="3" rx="1.5" fill="#FCFDFC"/>
+    <rect x="505" y="317" width="16" height="3" rx="1.5" fill="#FCFDFC"/>
+    <rect x="505" y="324" width="10" height="3" rx="1.5" fill="#FCFDFC"/>
+    <text x="540" y="309" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#8A6A1E">FUENTE</text>
+    <rect x="540" y="318" width="108" height="8" rx="4" fill="#0B4233"/>
+    <rect x="540" y="333" width="78" height="6" rx="3" fill="#B79B5A" opacity="0.7"/>
+    <rect x="656" y="312" width="52" height="20" rx="10" fill="#D6EADF"/>
+    <text x="682" y="326" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1F5848">Vigente</text>
+    <rect x="450" y="390" width="252" height="24" rx="12" fill="#EEF3F0"/>
+    <circle cx="726" cy="402" r="13" fill="#E85114"/>
+    <path d="M720 402 L731 402 M727 397.5 L731.5 402 L727 406.5" stroke="#FCFDFC" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" fill="#ffffff">Pisp<tspan fill="#7fb3e6">IA</tspan>r</text>
-  <text x="50" y="214" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#c3d3e3">Manual de operaciones</text>
-  <text x="50" y="242" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#c3d3e3">con asistente de IA</text>
-  <text x="50" y="290" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9cb3cb">Respuestas con fuentes citadas</text>
+  <rect x="430" y="70" width="324" height="352" rx="22" fill="none" stroke="#2C6B59" stroke-width="1.5"/>
 </svg>
